@@ -1,5 +1,5 @@
 ## Core
-this directory contains Core files of framework. you do not need to modify files in this unless you want to contribute to framework or modify the framework itself to fit your needs.
+this directory contains [[core|core]] files of framework. you do not need to modify files in this unless you want to contribute to framework or modify the framework itself to fit your needs.
 <br/><br/>
 :warning: **warning:** modification of these files can cause framework to stop working.
 
