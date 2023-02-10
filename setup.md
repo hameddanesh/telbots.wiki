@@ -12,3 +12,5 @@ git clone https://github.com/hameddanesh/telbots.git
 
 ## config database
 TelBots use default database tables for authentication and routeing. so to use the framework you need to create an empty database. then you should configure a config.php file along with your bot engin to allow framework track bot users.
+
+an example is available in [TelBots/Example](https://github.com/hameddanesh/telbots/tree/main/Example) folder
